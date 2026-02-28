@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* Header de Luxo */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 30px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    transition: 0.5s;
+}
+
+header.scrolled {
+    background: rgba(0, 0, 0, 0.9);
+    padding: 15px 50px;
+}
+
+.logo {
+    font-weight: 700;
+    letter-spacing: 5px;
+    font-size: 1.5rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #d5001c; /* Vermelho Porsche */
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.8));
+    z-index: 0;
+}
+
+.hero-content {
+    z-index: 1;
+}
+
+.hero-content h1 {
+    font-size: 5rem;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.btn-primary {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 40px;
+    border: 1px solid #fff;
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: 0.4s ease;
+}
+
+.btn-primary:hover {
+    background: #fff;
+    color: #000;
+}
+
+/* Animações */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 1.5s forwards ease-out;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+
+
+
+.home-specs {
+    display: flex; /* Alinha os cards um ao lado do outro */
+    justify-content: center; /* Centraliza o grupo no meio da página */
+    align-items: center;
+    gap: 80px; /* Cria um espaçamento elegante entre os números */
+    background-color: #000; /* Garante o fundo preto profundo */
+    padding: 100px 0; /* Dá respiro em cima e embaixo da seção */
+    border-top: 1px solid rgba(255, 255, 255, 0.1); /* Linha sutil de divisão */
+}
+
+.spec-card {
+    text-align: center;
+    display: flex;
+    flex-direction: column; /* Garante que o número fique acima do texto */
+}
+
+.spec-card h2 {
+    font-size: 3.5rem; /* Deixa o número grande e impactante */
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 10px;
+    letter-spacing: -2px;
+}
+
+.spec-card p {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 3px; /* Estilo clássico de marcas de luxo */
+    color: #888; /* Cinza suave para não brigar com o número */
+}
